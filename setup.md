@@ -1,4 +1,4 @@
-# ローカル開発を整える
+# ローカル開発環境を整える
 ## ゴール
 Atom + Git + Monaca LocalKit + Monacaデバッガーで開発できる状態を整える
 ## Atomを利用するメリット
@@ -25,8 +25,8 @@ Atom + Git + Monaca LocalKit + Monacaデバッガーで開発できる状態を�
       * 開いているプロジェクトを保存して次回起動時に呼び出したりできる
     * [Japanese Wrap](https://atom.io/packages/japanese-wrap)
       * ウィンドウのサイズによって日本語の折り返しなどをよしなにしてくれる
-3. リアルタイムプレビュー機能を強化する
- * atomではデフォルトでHTMLのリアルタイムプレビュー機能が利用できる(control + Shift + m)が、デフォルトだとHTML上で読み込んでいるCSSは読み込んでくれない
+3. ライブプレビュー機能を強化する
+ * atomではデフォルトでHTMLのライブプレビュー機能が利用できる(control + Shift + m)が、デフォルトだとHTML上で読み込んでいるCSSは読み込んでくれない
   * 以下のプラグインをインストールで解決
   * [atom-html-preview](https://atom.io/packages/atom-html-preview)
 
